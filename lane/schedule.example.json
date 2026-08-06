@@ -1,0 +1,27 @@
+{
+  "_comment": "One lane per entry. Copy to schedule.json and edit. Lanes ship disabled: run one by hand until you have watched three good outputs in a row.",
+  "lanes": [
+    {
+      "id": "weekly-research",
+      "enabled": false,
+      "prompt_file": "lane/prompts/research-brief.example.md",
+      "schedule": "WEEKLY MON 06:00",
+      "timeout_minutes": 20,
+      "output": "data/lanes/weekly-research/latest.md",
+      "transcript_dir": "data/lanes/weekly-research",
+      "review": "required",
+      "notes": "Timeout is about double the longest measured run. The reaper's -MaxAgeMinutes must be larger than this number, or it will kill healthy work."
+    },
+    {
+      "id": "daily-inbox-triage",
+      "enabled": false,
+      "prompt_file": "lane/prompts/triage.example.md",
+      "schedule": "DAILY 07:15",
+      "timeout_minutes": 10,
+      "output": "data/lanes/daily-inbox-triage/latest.md",
+      "transcript_dir": "data/lanes/daily-inbox-triage",
+      "review": "required",
+      "notes": "A lane that reads and summarises only. Anything that sends, posts or pays belongs behind the review gate, not inside the lane."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# The kit writes its runtime artifacts under data/. None of them belong in git:
+# a heartbeat is machine-local, a ledger is an account record, a log is noise.
+data/
+*.log
+__pycache__/
+*.pyc
