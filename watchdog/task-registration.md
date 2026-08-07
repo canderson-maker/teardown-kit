@@ -7,6 +7,15 @@ is your home directory; on POSIX it is `$HOME`.
 
 ## Windows (Task Scheduler)
 
+**Run these from cmd.exe, not PowerShell.** The `\"` escapes below are
+cmd syntax. Pasted into PowerShell, they arrive at schtasks mangled, the
+task registers anyway, and every run fails instantly with a nonzero
+result code and an empty log — we lost 23 hours to exactly this the day
+after writing this file. From PowerShell, use `Register-ScheduledTask`
+with `New-ScheduledTaskAction` instead (no string-quoting layer at all).
+Whichever way you register, run the task once and READ THE LOG before
+you trust it; "Status: Ready" proves registration, not execution.
+
 **1. Start it at logon.**
 
 ```
