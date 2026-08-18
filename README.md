@@ -1,8 +1,9 @@
 # teardown-kit
 
-**The machine this harness protects has published 46 YouTube videos with
+**The machine this harness protects has published 74 YouTube videos with
 zero human edits.** Scripts, voice, footage, thumbnails, titles,
-descriptions, upload, schedule. Nobody touches a frame.
+descriptions, upload, schedule. Nobody touches a frame — including the
+ten days its owner spent on vacation while it ran alone.
 
 This repo is not that machine. It is the harness around it.
 
